@@ -21,7 +21,7 @@ public class conectaDAO {
     
     public Connection getConnection() {
         try {
-            Connection conexao = DriverManager.getConnection("jdbc:mysql://localhost/auction_house", "root", "SENHA_REMOVIDA");
+            Connection conexao = DriverManager.getConnection("jdbc:mysql://localhost/auction_house?useSSL=false", "root", "SENHA_REMOVIDA");
             return conexao;
         } catch (SQLException ex) {
             Logger.getLogger(conectaDAO.class.getName()).log(Level.SEVERE, null, ex);
